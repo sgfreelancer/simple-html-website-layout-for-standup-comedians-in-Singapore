@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singapore Stand-Up Comedy</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+}
+
+header {
+    background: #ff3c00;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background: #000;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff3c00;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1504805572947-34fad45aed93') center/cover;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: #ff3c00;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+}
+
+.card button:hover {
+    background: #e63600;
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Singapore Stand-Up Comedy</h1>
+    <p>Laugh Out Loud with Singapore's Best Comedians</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Comedians</a>
+    <a href="#">Shows</a>
+    <a href="#">Videos</a>
+    <a href="#">Book Tickets</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Live Comedy Shows Every Weekend</h2>
+    <p>Experience the best stand-up comedy in Singapore</p>
+</section>
+
+<section class="section">
+    <h2>Featured Comedians</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x200">
+            <h3>Rahul Kumar</h3>
+            <p>Known for witty tech jokes and real-life humor.</p>
+            <button>View Profile</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x200">
+            <h3>Jason Tan</h3>
+            <p>Singapore lifestyle and cultural comedy expert.</p>
+            <button>View Profile</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x200">
+            <h3>Priya Menon</h3>
+            <p>Sharp observational comedy with global appeal.</p>
+            <button>View Profile</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Upcoming Shows</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Comedy Night Live</h3>
+            <p>Date: 15 April 2026</p>
+            <p>Venue: Clarke Quay</p>
+            <button>Book Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Weekend Laugh Fest</h3>
+            <p>Date: 22 April 2026</p>
+            <p>Venue: Marina Bay</p>
+            <button>Book Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Open Mic Night</h3>
+            <p>Date: 29 April 2026</p>
+            <p>Venue: Orchard Road</p>
+            <button>Book Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Watch Comedy Clips</h2>
+
+    <iframe width="320" height="180"
+        src="https://www.youtube.com/embed/tgbNymZ7vqY">
+    </iframe>
+
+</section>
+
+<section class="section">
+    <h2>Book a Comedian</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required><br><br>
+        <input type="email" placeholder="Your Email" required><br><br>
+        <input type="text" placeholder="Event Date"><br><br>
+        <textarea placeholder="Event Details"></textarea><br><br>
+        <button type="submit">Send Request</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Singapore Stand-Up Comedy | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
